@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Dalam Kota",
+    "fee": 0
+  },
+  {
+    "name": "Sekitar 3-5 km",
+    "fee": 5000
+  },
+  {
+    "name": "Luar Area (5-10 km)",
+    "fee": 10000
+  }
+]
